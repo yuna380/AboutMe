@@ -1,0 +1,90 @@
+body{
+    margin: 0; /* Remove all default outer margins */
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background-color: #f2f0ed;
+    color: #222;
+}
+
+.home-button{
+    position: sticky;
+    top: 2vh;
+    left: 2vw;
+    display: inline-block;
+    z-index: 10; /* Make sure it appears above other elements */
+}
+
+.home-button img{
+    width: 15vw;
+    min-width: 120px;
+    transition: opacity 0.3 ease;
+}
+
+.home-button:hover img{
+    opacity: 0.7;
+}
+
+.main{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden; /* Hide anything that goes beyond the area */
+}
+
+.main-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Scale and crop image to fill without distortion */
+}
+
+.main-title{
+    position: absolute;
+    right: 10vw;
+    bottom: 15vh;
+    font-size: 8vw;
+    color: white;
+    font-weight: 700;
+    letter-spacing: 0.4vw;
+    text-shadow: 0 0.5vw 1vw rgba(0,0,0,0.5);
+}
+
+/* bottom */
+
+.content{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 6vh 8vw;
+    background-color: #f5f3f1;
+    gap: 4vw; /* Add spacing between content blocks */
+}
+
+.photo-grid{
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2vw;;
+}
+
+.photo-grid img{
+    width: 100%;
+    border-radius: 0.6vw;
+}
+
+.text-block{
+    flex: 1;
+    max-width: 15vw;
+    align-self: center; /* Vertically center within the flex container */
+    position: relative;
+    left: 25vw;
+    top: 20vh;
+    right: 20vw;
+}
+
+.text-block h2{
+    font-size: 30px;
+    margin-bottom: 1.5vh;
+}
+
+.text-block p{
+    line-height: 1.8;
+    font-size: 1.1vw;
+}

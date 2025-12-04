@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Include padding and border in total element size */
+}
+
+html, body{
+    width: 100vw;
+    height: 100vh;
+    overflow-y: auto; /* Allow vertical scrolling */
+}
+
+body {
+    display: flex;
+    justify-content: center; /* Center items horizontally */
+    align-items: center; /* Center items vertically */
+    width: 100vw;
+    height: 100vh;
+    background-color: #F0F8FF;
+    background-image: url(../images/background.jpg);
+    /* background-size: cover; */
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    max-width: none;
+    background: rgba(0,0,0,0.3); /* Semi-transparent black overlay */
+    border-radius: 0;
+    /* overflow: hidden; */ 
+
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column; /* Stack child elements vertically */
+}
+
+header{
+    text-align: left;
+    padding: 2vw 3vw;
+}
+
+header h1 {
+    font-family: "Brush Script MT", cursive;
+    color: #F0F8FF;
+    font-size: 2.5em;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+header h1 span {
+    font-family: "Brush Script MT", cursive;
+    color: #F0F8FF;
+    font-size: 1.2em;
+    font-weight: 300;
+}
+
+.credit{
+    font-size: 0.9em;
+    color: #ddd;
+    margin-top: 8px;
+}
+
+.gallery{
+    /* flex: 3; */
+    display: flex;
+    flex-direction: column; /* Stack images vertically */
+     /* justify-content: space-between; */
+    gap: 0.5vw;
+}
+
+.image-box{
+    position: relative;
+    /* flex: 1; */
+    width: 80vw;
+    height: 33vh;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: center;
+    text-decoration: none; /* Remove link underlines */
+    display: block;
+    transition: transform 0.4s ease, filter 0.4 ease;
+}
+
+.image-box:hover{
+    transform: scale(1.02);
+    filter: brightness(1.15);
+}
+
+.overlay{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding: 1em 1.5em;
+    background: rgba(0,0,0,0.6);
+    transition: background 0.3 ease;
+}
+
+.image-box:hover .overlay{
+    background: rgba(0,0,0,0.6);
+}
+
+.overlay h2{
+    color: white;
+    font-size: 1.5em;
+    font-family: 'Comic Neue', cursive;
+}
+
